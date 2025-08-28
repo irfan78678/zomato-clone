@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="delivery.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <title>Delivery</title>
+</head>
+<body>
+    <header>
+  <div class="navbar">
+    
+    <!-- Logo -->
+    <div class="nav-logo border">
+      <div class="logo"></div>
+    </div>
+
+    <!-- Search bar -->
+    <div class="nav-search-border">
+    <div class="nav-search-border1">
+      <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <p>ASC South Nagashettyhal</p>
+      <i class="fa-solid fa-grip-lines-vertical"></i>
+      
+      <button class="search-icon" onclick="goToSearch()">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <input id="searchInput" placeholder="Search for reslaurant cuisine or a dish" class="search-input">
+    </div>
+
+    <!-- Right buttons -->
+    <div class="button-login-Sing">
+      <button onclick="login()" class="nav-button">Log in</button>
+      <button class="singup" onclick="singup()">Sign up</button>
+    </div>
+    
+  </div>
+
+  <!-- Search results -->
+  <div id="result"></div>
+  </header>
+
+
+  <div class="city">
+    <p>Home /</p> <br><p>India /</p><br><p>Bengaluru /</p><br><p>South Bangalore /</p><br><p>Viveka Nagar, Koramangala Restaurants</p>
+  </div>
+
+
+  <div class="dinneres">
+    <button class="dinnerbutton1" onclick="dinnerout()">
+    <div class="dinner1">
+        <div class="dinnerimage1"></div>
+        Dinner out
+    </div>
+    </button>
+    
+    <button class="dinnerbutton2">
+    <div class="dinner2">
+        <div class="dinnerimage2"></div>
+        Delivery</div>
+        </button> 
+
+
+     <button class="dinnerbutton3" onclick="nightllife()">  
+    <div class="dinner3">
+        <div class="dinnerimage3" ></div>
+    Nightlife</div>
+  </button> 
+  </div>
+
+  <!--box2-->
+
+  <div class="box2">
+    <div class="box2h">
+        <h2>Inspiration for your first order</h2>
+    </div>
+
+    <div class="slider-container">
+    <div class="slider">
+
+      <div class="slide">
+        <img src="biryani.avif" alt="Image 1">
+        <div class="info">Biryani</div>
+      </div>
+
+
+      <div class="slide">
+        <img src="chicken.avif" alt="Image 2">
+        <div class="info">Chicken</div>
+      </div>
+
+      <div class="slide">
+        <img src="vegmeal.avif" alt="Image 3">
+        <div class="info">Veg Meal</div>
+      </div>
+
+      <div class="slide">
+        <img src="pizza.avif" alt="Image 4">
+        <div class="info">Pizza</div>
+      </div>
+
+      <div class="slide">
+        <img src="burger.avif" alt="Image 5">
+        <div class="info">Burger</div>
+      </div>
+
+      <div class="slide">
+        <img src="thali.avif" alt="Image 6">
+        <div class="info">Thali</div>
+      </div>
+
+      <div class="slide">
+        <img src="cake.avif" alt="Image 7">
+        <div class="info">Cake</div>
+      </div>
+
+      <div class="slide">
+        <img src="northindia.avif" alt="Image 8">
+        <div class="info">North Indian</div>
+      </div>
+
+      <div class="slide">
+        <img src="dosa.avif" alt="Image 9">
+        <div class="info">Dosa</div>
+      </div>
+
+      <div class="slide">
+        <img src="friedrice.avif" alt="Image 10">
+        <div class="info">Fried Rice</div>
+      </div>
+
+      <div class="slide">
+        <img src="sweete.avif" alt="Image 11">
+        <div class="info">Sweete</div>
+      </div>
+
+      <div class="slide">
+        <img src="rolls.avif" alt="Image 12">
+        <div class="info">Rolls</div>
+      </div>
+
+
+      
+
+    </div>
+  </div>
+    <div class="button-container">
+    <button onclick="moveLeft()" class="arrow">&larr;</button>
+    <button onclick="moveRight()" class="arrow">&rarr;</button>
+  </div>
+</div>
+</div>
+
+
+<!--box3-->
+
+  <div class="box3h2">
+    <h3>Top brands for you</h3></div>
+<div class="box3">
+
+  
+
+
+  <div class="box3img">
+    <img src="dominospizza.png" alt="Image 1">
+    <div class="infoo">Dominos Pizza</div>
+  </div>
+
+  <div class="box3img">
+    <img src="kfc.png" alt="Image 2">
+    <div class="infooo"> KFC</div>
+  </div>
+
+  <div class="box3img">
+    <img src="burgerking.png" alt="Image 3">
+    <div class="infoo">Burger King</div>
+  </div>
+
+  <div class="box3img">
+    <img src="nandhana.avif" alt="Image 4">
+    <div class="infoo">Nandhana Palace</div>
+  </div>
+
+  <div class="box3img">
+    <img src="mcdonald.avif" alt="Image 5">
+    <div class="infoo">MC Donald's</div>
+  </div>
+
+
+</div>
+
+<!--box4-->
+
+<div class="box4h1">
+  <h1>Asc South, Nagashettyhalli, Agram Restaurants</h1>
+</div>
+
+<div class="South12">
+
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="pohapoint.avif">
+      <p class="Imagep1"><b>Poha Point:</b></p>
+      <p class="Imagep2">Maharashtrian, Street Food....₹100 for one</p>
+    </div>
+  </div>
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="paradisebiryani.avif">
+      <p class="Imagep1"><b>Paradise Biryani:</b></p>
+      <p class="Imagep2">Biryani, Kebab, North Indian....₹450 for one</p>
+    </div>
+  </div>
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="bascoandfry.avif">
+      <p class="Imagep1"><b>Basco and Fry:</b></p>
+      <p class="Imagep2">Burger, American, Continental..₹350 for one</p>
+    </div>
+  </div>
+
+  
+</div>
+
+<div class="South12">
+
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="kfckfc.webp">
+      <p class="Imagep1"><b>KFC:</b></p>
+      <p class="Imagep2">Burger, Rolls, Fast Food...₹200 for one</p>
+    </div>
+  </div>
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="nagarjuna.avif">
+      <p class="Imagep1"><b>Nagarjuna-Since 1984</b></p>
+      <p class="Imagep2">Andhra, Biryani, South Indian..₹400 for one</p>
+    </div>
+  </div>
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="indiasweet.avif">
+      <p class="Imagep1"><b>India Sweet House</b></p>
+      <p class="Imagep2">Mithai, Street Food........₹150 for one</p>
+    </div>
+  </div>
+
+</div>
+<footer>
+  <div class="footerr">
+    <p class="footerrpp">By continuing past this page, you agree to our Terms of Service, Cookie Policy, Privacy Policy and Content Policies. All trademarks are properties of their respective owners. 2008-2025 © Zomato™ Ltd. All rights reserved.</p>
+
+  </div>
+</footer>
+
+  <script src="delivery.js"></script>
+</body>
+</html>

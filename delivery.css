@@ -1,0 +1,380 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #fdfdfd;
+    padding-left: 40px;
+  padding-right: 40px;
+}
+
+
+/* Navbar container */
+.navbar {
+  height: 80px;
+  width: 100%;
+  background-color: white;
+  background: #fdfdfd;
+  display: flex;
+  align-items: center;
+  justify-content: space-between; /* logo - search - login/signup */
+  padding: 0 30px;
+
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+/* Logo */
+.logo {
+  background-image: url(zomato-logo.jpg); /* replace with your logo */
+  background-size: cover;
+  background-position: center;
+  height: 55px;
+  width: 170px;
+  border-radius: 8px;
+}
+
+/* Search bar container */
+.nav-search-border {
+  display: flex;
+  align-items: center;
+  width: 50%;              /* responsive */
+  max-width: 600px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  border-radius: 8px;
+  padding: 6px 12px;
+  gap: 10px;
+  
+}
+
+.nav-search-border1 {
+  color: #e23744; /* Zomato red */
+  font-size: 18px;
+  border-radius: 10px solid black;
+}
+
+.nav-search-border p {
+  font-size: 14px;
+  font-weight: 500;
+  margin-right: 8px;
+  white-space: nowrap;
+}
+
+/* Input field */
+.search-input {
+  flex: 1;
+  border: none;
+  outline: none;
+  padding: 8px;
+  font-size: 15px;
+  background: transparent;
+}
+
+/* Search button */
+.search-icon {
+  color: #555;
+  border: none;
+  background: transparent;
+  cursor: pointer;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Right side buttons */
+.button-login-Sing {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-button,
+.singup {
+  padding: 8px 16px;
+  font-size: 15px;
+  border-radius: 6px;
+  cursor: pointer;
+ 
+  transition: 0.3s;
+}
+
+/* Login button (text only) */
+.nav-button {
+  background: none;
+  border: none;
+  color: #333;
+}
+
+
+/* Signup button (highlighted) */
+.singup {
+  background: #fdfdfd;
+   color: #333;
+  border: none;
+}
+
+.city{
+  display: flex;
+  height: 40px;
+
+  align-items: center;
+  padding-left: 40px
+}
+
+
+
+/*dinners*/
+
+.dinneres{
+
+  height: 100px;
+  display: flex;
+  align-items: center;
+
+}
+
+.dinnerimage1{
+  background-image: url(dining-out.avif);
+  background-size: cover;
+  background-position: center;
+  height: 70px;
+  width: 70px;
+
+  
+}
+
+.dinner1{
+  display: flex;
+  align-items: center;
+  padding-left: 70px;
+  padding-right: 70px;
+  font-size: 25px;
+   border-radius: 70px;
+
+ 
+}
+.dinnerbutton1{
+  border:none;
+  cursor: pointer;
+  background-color: #fdfdfd;
+  color: #333;
+
+}
+.dinner1:active {
+  background-color: #e23744; /* Zomato red */
+  color: white;
+}
+
+.dinnerimage2{
+  background-image: url(delivery.webp);
+  background-size: cover;
+  background-position: center;
+  height: 70px;
+  width: 70px;
+}
+
+.dinner2{
+  display: flex;
+  align-items: center;
+  padding-left: 70px;
+  padding-right: 70px;
+  font-size: 25px;
+  border-radius: 70px;
+  background-color: #e23744;
+  color: white;
+}
+.dinnerbutton2{
+  border:none;
+  cursor: pointer;
+  background-color: #fdfdfd;
+  color: #333;
+
+}
+.dinner2:active {
+  background-color: #e23744;
+  color: white;
+}
+
+.dinnerimage3{
+  background-image: url(nidhtlife.webp);
+  background-size: cover;
+  background-position: center;
+  height: 70px;
+  width: 70px;
+}
+
+
+.dinner3{
+  display: flex;
+  align-items: center;
+  padding-left: 70px;
+  padding-right: 70px;
+  font-size: 25px;
+   border-radius: 70px;
+}
+.dinnerbutton3{
+  border:none;
+  cursor: pointer;
+  background-color: #fdfdfd;
+  color: #333;
+
+}
+.dinner3:active {
+  background-color: #e23744; /* Zomato red */
+  color: white;
+}
+
+/*box2*/
+
+.box2{
+    height: 300px;
+    background-color: rgb(248, 248, 248);
+}
+.box2h{
+    padding-left: 40px;
+    padding-top: 20px;
+}
+
+.slide img {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  background-size: cover;
+  
+}
+
+.slide{
+  margin-left: 40px;
+
+}
+.info{
+  padding-left: 56px;
+  padding-top: 10px;
+}
+.slider-container {
+  overflow: hidden; /* hide overflowing images */
+  width: 100%;
+}
+
+.slider {
+  display: flex;
+  transition: transform 0.9s ease-in-out; /* smooth slide */
+}
+
+.arrow{
+  border-radius: 40%;
+  font-size: 30px;
+  color: rgb(54, 54, 54);
+  background-color: white;
+  margin-left: 400px;
+  border: 2px solid rgb(54, 54, 54);;
+}
+
+.box3{
+  padding-left: 100px;
+  height: 200px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-right: 100px;
+}
+.box3h2{
+  font-size: 30px;
+  padding-top: 10px;
+  padding-left: 110px;
+}
+
+.box3img img {
+  height: 150px;
+  width: 150px;
+  border-radius: 50%;
+  margin-top: 20px;
+  background-size: cover;
+}
+
+.infoo{
+  padding-left: 20px;
+  padding-top: 10px;
+
+}
+.infooo{
+  padding-left: 55px;
+  padding-top: 10px;
+}
+
+.box4h1{
+  padding-top: 40px;
+  margin-left: 70px;
+}
+
+.South12{
+  height: 400px;
+  margin-top: 15px;
+  margin-left: 40px;
+  margin-bottom: 20px;
+  margin-right: 40px;
+  display: flex;
+  justify-content: space-between;
+
+}
+.Southh1{
+  padding-top: 10px;
+  padding-left: 40px;
+}
+
+.Southimage1{
+  height: 400px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  width: 350px;
+  border-radius: 20px;
+  
+}
+.image01 img{
+  height: 300px;
+  width: 300px;
+  background-size: cover;
+  margin-left: 25px;
+  margin-top: 10px;
+  border-radius: 20px;
+}
+.Imagep1{
+  font-size: 20px;
+  padding-top: 5px;
+  margin-left: 22px;
+}
+
+.Imagep2{
+  font-size: 15px;
+  padding-top: 5px;
+  margin-left: 22px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+.Imagep3{
+  font-size: 15px;
+  padding-top: 5px;
+  margin-left: 22px;
+  color: rgba(0, 0, 0, 0.6);
+}
+/*footer*/
+
+.footerr{
+  height: 100px;
+  background-color:rgb(248, 248, 248);
+  align-items: center;
+  justify-content: center;
+  display: flex;
+
+}
+.footerrpp{
+  padding-left: 40px;
+  padding-right: 40px;
+  color: rgb(79, 79, 79);;
+}
+
+

@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="home.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <title>Dinner out</title>
+</head>
+<body>
+    <header>
+  <div class="navbar">
+    
+    <!-- Logo -->
+    <div class="nav-logo border">
+      <div class="logo"></div>
+    </div>
+
+    <!-- Search bar -->
+    <div class="nav-search-border">
+    <div class="nav-search-border1">
+      <i class="fa-solid fa-location-dot"></i>
+      </div>
+      <p>ASC South Nagashettyhal</p>
+      <i class="fa-solid fa-grip-lines-vertical"></i>
+      
+      <button class="search-icon" onclick="goToSearch()">
+        <i class="fa-solid fa-magnifying-glass"></i>
+      </button>
+      <input id="searchInput" placeholder="Search for reslaurant cuisine or a dish" class="search-input">
+    </div>
+
+    <!-- Right buttons -->
+    <div class="button-login-Sing">
+      <button onclick="login()" class="nav-button">Log in</button>
+      <button class="singup" onclick="singup()">Sign up</button>
+    </div>
+    
+  </div>
+
+  <!-- Search results -->
+  <div id="result"></div>
+  </header>
+
+
+  <div class="city">
+    <p>Home /</p> <br><p>India /</p><br><p>Bengaluru /</p><br><p>South Bangalore /</p><br><p>Viveka Nagar, Koramangala Restaurants</p>
+  </div>
+
+
+  <div class="dinneres">
+    <button class="dinnerbutton1" onclick="dinnerout()">
+    <div class="dinner1">
+        <div class="dinnerimage1"></div>
+        Dinner out
+    </div>
+    </button>
+    
+    <button class="dinnerbutton2" onclick="delivery()">
+    <div class="dinner2">
+        <div class="dinnerimage2"></div>
+        Delivery</div>
+        </button> 
+
+
+     <button class="dinnerbutton3" onclick="nightllife()">  
+    <div class="dinner3">
+        <div class="dinnerimage3"></div>
+    Nightlife</div>
+  </button> 
+  </div>
+
+
+  <div class="dining-out">
+    <h2 class="dining-out-h2">Collections</h2>
+    <div class="dining-out-p">
+      <p>Explore curated lists of top restaurants, cafes, pubs, and bars in Bengaluru, based on trends</p>
+      <p>All collections in Bengaluru</p>
+    </div>
+
+
+     <div class="slider-container">
+    <div class="slider">
+
+      <div class="slide">
+        <img src="toptrendingsport.avif" alt="Image 1">
+        <div class="info">Top Trending Spot</div>
+      </div>
+
+      <div class="slide">
+        <img src="skyhighslips.avif" alt="Image 2">
+        <div class="info">Sky High Slips</div>
+      </div>
+
+      <div class="slide">
+        <img src="newintwon.avif" alt="Image 3">
+        <div class="info">New In Town</div>
+      </div>
+
+      <div class="slide">
+        <img src="omakasebars.avif" alt="Image 4">
+        <div class="info">Omakase Bars</div>
+      </div>
+
+      <div class="slide">
+        <img src="itsadate.avif" alt="Image 5">
+        <div class="info">It’s a Date</div>
+      </div>
+
+      <div class="slide">
+        <img src="bustdinindplaces.avif" alt="Image 6">
+        <div class="info">Bustling Dining Places</div>
+      </div>
+
+      <div class="slide">
+        <img src="lconicrestaurants.avif" alt="Image 7">
+        <div class="info">Iconic Restaurants</div>
+      </div>
+
+      <div class="slide">
+        <img src="insta-wortysports.avif" alt="Image 8">
+        <div class="info">Insta-worthy Spots</div>
+      </div>
+
+    </div>
+  </div>
+  
+  <div class="button-container">
+    <button onclick="moveLeft()" class="arrow">&larr;</button>
+    <button onclick="moveRight()" class="arrow">&rarr;</button>
+  </div>
+</div>
+
+
+  <div class="Southh1">
+   <h1>Asc South, Nagashettyhalli, Agram Restaurants</h1> 
+  </div>
+<div class="South12">
+
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="maddysrestopub.avif">
+      <p class="Imagep1"><b>margin-left:</b></p>
+      <p class="Imagep2">North Indian, Continental...    ₹1,000 for two</p>
+      <p class="Imagep3">Koramangala 8th Block, Bangalore 1.3 km</p>
+    </div>
+  </div>
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="homiga.avif">
+      <p class="Imagep1"><b>Hominga</b></p>
+      <p class="Imagep2">Korean, Asian.....        ₹2,000 for two....</p>
+      <p class="Imagep3">Brigade Road, Bangalore......4.7 km</p>
+    </div>
+  </div>
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="thepizzabakery.avif">
+      <p class="Imagep1"><b>The pizza bakery</b></p>
+      <p class="Imagep2">Pizza, Italian, Pasta, Salad... ₹1,500 for two</p>
+      <p class="Imagep3">Koramangala 5th Block, Bangalore 2 km</p>
+    </div>
+  </div>
+
+  
+</div>
+
+<div class="South12">
+
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="babylonia.avif">
+      <p class="Imagep1"><b>Babylonia</b></p>
+      <p class="Imagep2">Continental, North Indian, Asian ₹1,500 for two</p>
+      <p class="Imagep3">Koramangala 7th Block, Bangalore 1.8 km</p>
+    </div>
+  </div>
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="muro.avif">
+      <p class="Imagep1"><b>Mura</b></p>
+      <p class="Imagep2">Thai, Cantonese, Salad, Desserts ₹2,800 for two</p>
+      <p class="Imagep3">Church Street, Bangalore 5.1 km</p>
+    </div>
+  </div>
+
+  <div class="Southimage1">
+    <div class="image01">
+      <img src="secretstory.avif">
+      <p class="Imagep1"><b>Secret Story</b></p>
+      <p class="Imagep2">European, Pizza, Mediterranean ₹1,800 for two</p>
+      <p class="Imagep3">Koramangala 8th Block, Bangalore 1.3 km</p>
+    </div>
+  </div>
+
+</div>
+
+<footer>
+  <div class="footerr">
+    <p class="footerrpp">By continuing past this page, you agree to our Terms of Service, Cookie Policy, Privacy Policy and Content Policies. All trademarks are properties of their respective owners. 2008-2025 © Zomato™ Ltd. All rights reserved.</p>
+
+  </div>
+</footer>
+
+
+
+
+
+
+<script src="home.js"></script>
+</body>
+</html>
+
+
+ 
+  
+  
+  
+
+
+
